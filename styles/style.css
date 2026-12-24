@@ -23,6 +23,13 @@
   padding: var(--page-padding, 10px);
 }
 
+@supports (block-size: 100dvh) {
+  .header,
+  .footer {
+    block-size: 100dvh;
+  }
+}
+
 .decorated-zone::before,
 .decorated-zone::after {
   position: absolute;
